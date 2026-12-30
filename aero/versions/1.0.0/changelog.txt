@@ -1,0 +1,260 @@
+# ✈️ Aero Tofu 1.0.0
+
+**Thank you for playing! Danke fürs Spielen!** 💙
+
+I hope you have as much fun playing this as I had making it.
+
+Special thanks to **Bento**, my unpaid beta tester. Found a bug? Use `/bug`, the bug button in the pause menu or the forum in our Discord. Or just blame Bento.
+
+---
+
+## ✨ Added (44)
+
+- Artifice Create Recipes 0.1.2
+- Asphodel API 1.5.1 (client)
+- Clear Void 1.3.1 (client)
+- Cool Rain Reforged 1.0.2
+- Create Aeronautics: Rechiseled Compatibility 1.2.2
+- Create: Bits 'n' Tracks Community Edition 3.2.0
+- Create: Connected 1.3.4
+- Create: Steam 'n' Rails 1.8.2
+- Cristel Lib 3.1.7
+- Cut Through 21.1.0 (client)
+- Diorama 0.7.0 (Aero build, client)
+- Ember's Questing 1.12.0
+- EMF Compat: Carry On 2.2.0 (client)
+- EMF Compat: Core 2.4.0 (client)
+- EMF Compat: Create 2.1.1 (client)
+- EMF Compat: Exposure 1.0.1 (client)
+- EMF Compat: Supplementaries 1.1.2 (client)
+- Freecam (Fair Play) 2.0.0
+- Fresh Animations: Player Extension 1.1 (resource pack)
+- Fusion (Connected Textures) 1.3.20 (client)
+- Geckolib 4.9.6
+- Geophilic 3.7
+- Geophilic Backport 1.3.3
+- Inventory Tweaks: ReFoxed 1.4.0
+- Iron's Arms 'n Artifice 1.2.0
+- Iron's Lib 2.5.0
+- Just Player Heads 4.6
+- Lighty 3.0.0-beta.8 (client)
+- MezzConfig 0.7.6 (client)
+- Moog's Soaring Structures 2.3.1
+- Moog's Structure Lib 4.1.1
+- Moog's Voyager Structures 5.2.1
+- No Chat Reports 2.9.1
+- Papyrus Config Library 1.1.0
+- Rechiseled 1.3.0
+- Rechiseled: Create 1.1.1
+- Sable: Cool Rain 1.0.1 (client)
+- Sparse Structures 3.0
+- Supplementaries 4.1.10
+- Touch'n Motion 1.0.4
+- Vista 7.1.7
+- Vista - All The Cassettes 1.2.0
+- Voxy Server Side 0.25.0
+- YUNG's Better Nether Fortresses 3.1.5
+
+## 🗑️ Removed (17)
+
+- Copper Age Backport (part of Vanilla Backport)
+- Create - Xaero's map
+- Create BlueMap
+- Create Stuff 'N Additions x Sable & Aeronautics Compat (part of Create Stuff 'N Additions)
+- Create: Pipes'n physics
+- Create: Sound of Steam
+- Create: Stuff 'N Additions - Tank Fix
+- Freecam
+- FTB Library
+- FTB Quests
+- FTB Teams
+- Steam 'n' Rails Neoforge (community build)
+- SuperMartijn642's Config Lib
+- Xaero Train Map
+- Xaero's Minimap
+- Xaero's World Map
+- Shaders: Complementary Reimagined, Bliss
+
+## 🔄 Updated (120)
+
+- NeoForge: 21.1.248 → 21.1.269
+- Aero Tofu: 1.2.0 → 1.5.0
+- [EMF] Entity Model Features: 3.2.4 → 3.3.17
+- [ETF] Entity Texture Features: 7.1 → 7.2.11
+- Almanac: 1.5.2 → 1.26.11.1
+- AmbientSounds: 6.3.8 → 6.4.1
+- Amendments: 2.1.9 → 2.3.8
+- Architectury API: 13.0.11 → 13.0.12
+- Async Logger: 2.2.2 → 2.2.3
+- AsyncParticles: 21.1.4.2 → 21.1.4.14
+- Atmospherics: 2.6.5 → 2.6.9
+- Azimuth API: 1.4.7 → 1.4.10
+- BadOptimizations: 2.4.1 → 3.0.3
+- BaguetteLib: 2.0.5 → 2.0.9
+- Balm: 21.0.65 → 21.0.68
+- Barehanded: 1.6.6 → 1.7.2
+- Bits and Balance: 2.3 → 2.6.0
+- Burnt Basic: 1.10.4.2 → 1.10.5.4
+- Carry On: 2.2.6.13 → 2.2.8
+- CC: Tweaked: 1.120.2 → 1.123.0
+- Chat Heads: 0.15.7 → 0.15.9
+- Cirrus: 1.3.0 → 1.4.3
+- Cloth Config API: 15.0.140 → 15.0.166
+- Collective: 8.39 → 9.8
+- Colorwheel: 1.2.9 → 1.3.3
+- Companion: 6.2.2 → 6.3.1
+- Concurrent Chunk Management Engine: 0.4.0-alpha.0.120 → 0.4.0-alpha.0.124
+- Contraption Lights: 1.5.0-beta.3 → 1.6.3
+- Controlling: 19.0.5 → 19.0.7
+- Corpse x Curios API Compat: 4.0.1 → 4.2.1
+- Corpse: 1.1.13 → 1.1.22
+- CraterLib: 3.1.2 → 3.1.4
+- Create Aeronautics: 1.3.2 → 1.3.3
+- Create Deco: 2.1.3 → 2.2.0
+- Create Encased: 1.9.0-ht3 → 1.10.1-fix1
+- Create Propulsion: Simulated: 1.1.5 → 2.1
+- Create Railways Navigator: 0.9.1-C6 → 0.10.2-beta
+- Create Slice & Dice: 4.3.3 → 4.3.4
+- Create Smart Bounds: 1.0.0 → 1.1.0
+- Create Stuff 'N Additions: 2.1.4b → 2.1.5a
+- Create: Avionics ComputerCraft for Aeronautics: 0.5.2 → 0.8.3
+- Create: Bits 'n' Bobs: 2.2.7 → 2.3.5
+- Create: Blueprinted: 2.2.3 → 2.2.6
+- Create: Coasters Simulated: 0.1.5 → 0.1.6
+- Create: Compatible Storage: 2.13.0 → 2.14.0
+- Create: Copycats+: 3.0.8 → 3.0.11
+- Create: Deployer API: 0.1.2 → 1.4.0
+- Create: Diesel Generators: 1.3.15 → 1.3.16
+- Create: Dragons Plus: 1.11.7b → 1.11.10
+- Create: Enchantment Industry: 2.5.3b → 2.5.5
+- Create: Extra Gauges: 2.1.2 → 2.5.0
+- Create: Hypertubes: 0.6.0 → 0.6.1
+- Create: Liquid Fuel: 2.1.1 → 3.0.0
+- CreateBetterFps: 1.1.4 → 1.1.6
+- CreativeCore: 2.13.44 → 2.13.59
+- Curios API: 9.5.1 → 9.6.1
+- DragonLib: 3.0.28 → 3.1.2
+- Drippy Loading Screen: 3.1.5 → 3.2.1
+- EMI Loot: 0.7.9 → 0.7.10
+- Emojiful: 5.2.4 → 5.2.5
+- Entity Culling: 1.10.5 → 1.12.3
+- Explosive Enhancement: Reforged: 1.1.2 → 1.2.0
+- Exposure: 1.9.18 → 1.9.21
+- Extreme Sound Muffler: 3.56 → 4.07
+- Fancy Toasts: 1.5.1 → 1.6.1
+- FancyMenu: 3.9.12 → 3.11.2
+- Flerovium: 1.1.2 → 1.2.1
+- Forgified Fabric API: 0.116.7 → 0.116.15
+- Fresh Animations: 1.10.4 → 1.11.2
+- Fzzy Config: 0.7.6 → 0.7.7+fix1
+- ImmediatelyFast: 1.6.13 → 1.6.16
+- Immersive Overlays: 1.8.3 → 1.8.10
+- Inventory Essentials: 21.1.18 → 21.1.20
+- Ixeris: 4.6.5 → 4.7.1
+- Jade Addons: 6.1.0 → 6.1.2
+- Jade: 15.10.6 → 15.11.0
+- Just Enough Items (JEI): 19.50.0.414 → 19.76.1.484
+- Kerria: 1.3.2 → 1.4.0
+- Kiwi: 15.8.7 → 15.8.9
+- Kotlin for Forge: 5.12.0 → 5.14.0
+- KubeJS Diesel Generators: 1.2.4 → 1.2.8
+- KubeJS: 2101.7.2-build.374 → 2101.7.2-build.381
+- LambDynamicLights - Dynamic Lights: 4.8.10 → 4.8.12
+- Let Me Despawn: 1.5.0 → 1.26.11.1
+- Lithostitched: 1.8.0+beta4 → 1.8.1
+- Lootr: 1.11.38.124 → 1.11.38.128
+- MidnightLib: 1.9.3 → 1.10.1
+- MmmMmmMmmMmm: 2.1.0 → 2.1.2
+- ModernFix: 5.27.23 → 5.29.2
+- Moonlight Lib: 3.5.2 → 3.9.12
+- More Culling: 1.0.9 → 1.0.11
+- My Nether's Delight: 1.10.4 → 1.10.4.1
+- Ok Zoomer: 10.0.0-beta.13 → 10.0.0-beta.15
+- Particle Rain: 4.0.0-beta.11 → 4.0.4
+- Platform: 1.3.3 → 1.4.2
+- Polymorph: 1.1.0 → 1.2.0
+- Puzzles Lib: 21.1.52 → 21.1.66
+- Quick Right-Click: 1.9 → 3.0
+- Ragdoll Reactions: 0.7.0 → 0.8.0
+- Reese's Sodium Options: 2.2.3 → 2.2.9
+- Sable CleanUp: 0.3.0 → 0.4.0
+- Sable: 2.0.5 → 2.0.7
+- Sable: Player Ragdoll: 0.7.5 → 0.8.1
+- Separate Sable Render Distance (Aeronautics Addon): 1.8.5 → 2.1.3
+- Simple Voice Chat: 2.6.22 → 2.6.28
+- Sinytra Connector: 2.0.0-beta.14 → 2.0.0-beta.17
+- Sky Archipelago: 1.3.6 → 1.4
+- Sodium Extra: 0.9.3 → 0.9.7
+- Sodium: 0.8.13 → 0.8.15
+- Sophisticated Backpacks: 3.25.78.2107 → 3.26.28.2310
+- Sophisticated Core: 1.4.90.2299 → 1.5.55.2561
+- Spice of Life Onion: 1.5.6 → 1.5.7
+- Structure Layout Optimizer: 1.0.12 → 1.0.14
+- Strut Your Stuff: 1.3.0 → 1.3.1
+- SuperMartijn642's Core Lib: 1.1.24 → 1.1.30
+- The Roads More Travelled: 0.5.1 → 0.6
+- Trash Cans: 1.1.0 → 1.1.3
+- Vanilla Backport: 1.1.7.10 → 1.2.2
+- Wakes Reforged: 1.4.1 → 1.4.2
+- YUNG's API: 5.1.8 → 5.1.9
+
+## 🔧 Changed
+
+### World
+
+- Rivers and lakes on, islands from Y -32 to 120, titan islands with radius 160 to 256
+- Smaller oceans
+- Structures further apart, more Ancient Cities
+- End Sea from Y -100
+- No bats, Endermen pick up nothing
+- The Roads More Travelled: leaf erosion off
+
+### Ships and machines
+
+- Create Propulsion 2: Tilt Adapters without function, fuel thruster base thrust 800, thrusters usable from ComputerCraft
+- Optical Sensor range 15 → 64
+- ComputerCraft cables and wired modems almost weightless on ships
+- Diesel mixing: Black Dye Fluid 500 → 1000 mB
+
+### Items
+
+- Leather without animals: slimeball, dried kelp and water in a mixer, then a press
+- Carry On: animals, chests, barrels, cabinets and sacks only
+- Disabled: RCS Thrusters, Vector Core, Hydropump, Lidar, Curios jetpack, Ender Linker, Supplementaries Wrench, Breaching Shell modifier, Create: Avionics blocks
+- Enabled: Platinum Fluid Tank, Cable, Cable Relay
+- Felled trees drop their items after 30 minutes
+
+### Look and feel
+
+- Biome fog weaker in caves, swamps, taigas, jungles and snow, a little stronger at night
+- Photon as the only shader, off by default
+- Discord status with our own app
+- Locator Bar off
+- Freecam on servers: no flying through blocks, no interaction
+
+### Keys
+
+- Iron's: reload R, gun modifiers G
+- Shuffle Z, voice chat group K, Inventory Tweaks sort middle mouse
+- Barehanded: grab toggle and physics placement unbound
+- Existing players: change Shuffle, voice chat group and Barehanded by hand
+
+## 🐛 Fixed
+
+- Signs on ships without text
+- Item Drain on ships ignoring dropped items
+- Forced crawling in low ships
+- Wing and Symmetric Wing sticking together
+- Structures generating inside each other
+- Server freeze when a ship breaks leaves, glass or ice
+- Server freeze when a ComputerCraft thruster unloads
+- Server crash when dying while ragdolled
+- Endless dying after giving up in the Death Ragdoll
+- Bulk Fermenter broken after a reload
+- Game crash from Pale Garden music next to Extreme Sound Muffler
+- Startup crash from the Cardboard Helmet
+
+## ⚠️ Known issues
+
+- Schematic Table: 3D preview blank for some schematics with shaders on
+- Vista TVs and mirrors show the world without shaders
