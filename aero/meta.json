@@ -4,366 +4,331 @@
   "versions": [
     {
       "id": "0.1.0",
-      "releasedAt": 209384093820,
+      "releasedAt": 1748121459000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/project/Rus7W7Jm",
-          "curseforge": "https://modrinth.com/project/Rus7W7Jm",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/project/Rus7W7Jm"
         }
       }
     },
     {
       "id": "0.2.0",
-      "releasedAt": 209384093820,
+      "releasedAt": 1754331200000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/project/Rus7W7Jm",
-          "curseforge": "https://modrinth.com/project/Rus7W7Jm",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/project/Rus7W7Jm"
         }
       }
     },
     {
       "id": "0.3.0",
-      "releasedAt": 1755302400,
+      "releasedAt": 1755339787000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/project/Rus7W7Jm",
-          "curseforge": "https://modrinth.com/project/Rus7W7Jm",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/project/Rus7W7Jm"
         }
       }
     },
     {
       "id": "0.4.0",
-      "releasedAt": 1755302400,
+      "releasedAt": 1755344312000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/project/Rus7W7Jm",
-          "curseforge": "https://modrinth.com/project/Rus7W7Jm",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/project/Rus7W7Jm"
         }
       }
     },
     {
       "id": "0.5.0",
-      "releasedAt": 1755302400,
+      "releasedAt": 1755454519000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/project/Rus7W7Jm",
-          "curseforge": "https://modrinth.com/project/Rus7W7Jm",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/project/Rus7W7Jm"
         }
       }
     },
     {
       "id": "0.6.0",
-      "releasedAt": 1773273600,
+      "releasedAt": 1773344342000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/project/Rus7W7Jm",
-          "curseforge": "https://modrinth.com/project/Rus7W7Jm",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/project/Rus7W7Jm"
         }
       }
     },
     {
       "id": "0.7.0",
-      "releasedAt": 1775118354,
+      "releasedAt": 1775118354000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.7.0",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.0",
-      "releasedAt": 1775125510,
+      "releasedAt": 1775125510000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.0",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.1",
-      "releasedAt": 1775126441,
+      "releasedAt": 1775126441000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.1",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.2",
-      "releasedAt": 1775127620,
+      "releasedAt": 1775127620000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.2",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.3",
-      "releasedAt": 1775129125,
+      "releasedAt": 1775129125000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.3",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.4",
-      "releasedAt": 1775164687,
+      "releasedAt": 1775164687000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.4",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.5",
-      "releasedAt": 1776005080,
+      "releasedAt": 1776005080000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.5",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.6",
-      "releasedAt": 1776007843,
+      "releasedAt": 1776007843000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.6",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.7",
-      "releasedAt": 1776200019,
+      "releasedAt": 1776200019000,
       "promotions": {
         "downloads": {
           "modrinth": "https://modrinth.com/modpack/aero-tofu/version/0.8.7",
-          "curseforge": "https://modrinth.com/modpack/aero-tofu",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "curseforge": "https://modrinth.com/modpack/aero-tofu"
         }
       }
     },
     {
       "id": "0.8.8",
-      "releasedAt": 1776977792,
+      "releasedAt": 1776977792000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.8.8/Aero%20Tofu-0.8.8.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.8.8/Aero%20Tofu-0.8.8.mrpack"
         }
       }
     },
     {
       "id": "0.8.9",
-      "releasedAt": 1777393158,
+      "releasedAt": 1777393158000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.8.9/Aero%20Tofu-0.8.9.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.8.9/Aero%20Tofu-0.8.9.mrpack"
         }
       }
     },
     {
       "id": "0.9.0",
-      "releasedAt": 1777571529,
+      "releasedAt": 1777571529000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.0/Aero%20Tofu-0.9.0.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.0/Aero%20Tofu-0.9.0.mrpack"
         }
       }
     },
     {
       "id": "0.9.1",
-      "releasedAt": 1777724690,
+      "releasedAt": 1777724690000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.1/Aero%20Tofu-0.9.1.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.1/Aero%20Tofu-0.9.1.mrpack"
         }
       }
     },
     {
       "id": "0.9.2",
-      "releasedAt": 1777802524,
+      "releasedAt": 1777802524000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.2/Aero%20Tofu-0.9.2.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.2/Aero%20Tofu-0.9.2.mrpack"
         }
       }
     },
     {
       "id": "0.9.3",
-      "releasedAt": 1780089576,
+      "releasedAt": 1780089576000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.3/Aero%20Tofu-0.9.3.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.3/Aero%20Tofu-0.9.3.mrpack"
         }
       }
     },
     {
       "id": "0.9.4",
-      "releasedAt": 1780262927,
+      "releasedAt": 1780262927000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.4/Aero%20Tofu-0.9.4.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.4/Aero%20Tofu-0.9.4.mrpack"
         }
       }
     },
     {
       "id": "0.9.5",
-      "releasedAt": 1780348810,
+      "releasedAt": 1780348810000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.5/Aero%20Tofu-0.9.5.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.5/Aero%20Tofu-0.9.5.mrpack"
         }
       }
     },
     {
       "id": "0.9.6",
-      "releasedAt": 1780786965,
+      "releasedAt": 1780786965000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.6/Aero%20Tofu-0.9.6.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.6/Aero%20Tofu-0.9.6.mrpack"
         }
       }
     },
     {
       "id": "0.9.7",
-      "releasedAt": 1780789624,
+      "releasedAt": 1780789624000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.7/Aero%20Tofu-0.9.7.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.7/Aero%20Tofu-0.9.7.mrpack"
         }
       }
     },
     {
       "id": "0.9.8",
-      "releasedAt": 1781196451,
+      "releasedAt": 1781196451000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.8/Aero%20Tofu-0.9.8.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.8/Aero%20Tofu-0.9.8.mrpack"
         }
       }
     },
     {
       "id": "0.9.9",
-      "releasedAt": 1785609068,
+      "releasedAt": 1785609068000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9/Aero%20Tofu-0.9.9.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9/Aero%20Tofu-0.9.9.mrpack"
         }
       }
     },
     {
       "id": "0.9.9a",
-      "releasedAt": 1786229639,
+      "releasedAt": 1786229639000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9a/Aero%20Tofu-0.9.9a.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9a/Aero%20Tofu-0.9.9a.mrpack"
         }
       }
     },
     {
       "id": "0.9.9b",
-      "releasedAt": 1786264957,
+      "releasedAt": 1786264957000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9b/Aero.Tofu-0.9.9b.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9b/Aero.Tofu-0.9.9b.mrpack"
         }
       }
     },
     {
       "id": "0.9.9c",
-      "releasedAt": 1786269606,
+      "releasedAt": 1786269606000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9c/Aero.Tofu-0.9.9c.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9c/Aero.Tofu-0.9.9c.mrpack"
         }
       }
     },
     {
       "id": "0.9.9d",
-      "releasedAt": 1788082426,
+      "releasedAt": 1788082426000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9d/Aero.Tofu-0.9.9d.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9d/Aero.Tofu-0.9.9d.mrpack"
         }
       }
     },
     {
       "id": "0.9.9e",
-      "releasedAt": 1788129195,
+      "releasedAt": 1788129195000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9e/Aero.Tofu-0.9.9e.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v0.9.9e/Aero.Tofu-0.9.9e.mrpack"
         }
       }
     },
     {
       "id": "1.0.0-rc1",
-      "releasedAt": 1793463579,
+      "releasedAt": 1793463579000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v1.0.0-rc1/Aero.Tofu-1.0.0-rc1.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v1.0.0-rc1/Aero.Tofu-1.0.0-rc1.mrpack"
         }
       }
     },
     {
       "id": "1.0.0-rc2",
-      "releasedAt": 1793543091,
+      "releasedAt": 1793543091000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v1.0.0-rc2/Aero.Tofu-1.0.0-rc2.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v1.0.0-rc2/Aero.Tofu-1.0.0-rc2.mrpack"
         }
       }
     },
     {
       "id": "1.0.0-rc3",
-      "releasedAt": 1796418339,
+      "releasedAt": 1796418339000,
       "promotions": {
         "downloads": {
-          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v1.0.0-rc3/Aero.Tofu-1.0.0-rc3.mrpack",
-          "generic": "https://discord.gg/srgVxKAQGN/"
+          "github": "https://github.com/Tofukohai/MC-Aero-Files/releases/download/v1.0.0-rc3/Aero.Tofu-1.0.0-rc3.mrpack"
         }
       }
     }
